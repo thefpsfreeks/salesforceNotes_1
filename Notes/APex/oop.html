@@ -1,0 +1,211 @@
+ <div style="display:flex;flex-direction:column;background:white;border: 2px solid #f3f2f2;border-radius: 10px;">
+
+        <div class="slds-page-header slds-page-header_record-home" style="margin-bottom:10px;">
+            <div class="slds-page-header__row">
+                <div class="slds-page-header__col-title">
+                    <div class="slds-media" style="display:flex;align-items:center;">
+                        <div class="slds-media__figure">
+                            <span class="slds-icon_container slds-icon-standard-opportunity">
+                                <lightning-icon icon-name="standard:customer_360" size="medium"></lightning-icon>
+                            </span>
+                        </div>
+                        <div class="slds-media__body">
+                            <div class="slds-page-header__name">
+                                <div class="slds-page-header__name-title">
+                                    <h1>
+                                        <span class="slds-page-header__title slds-truncate">Student Profile</span>
+                                    </h1>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slds-page-header__col-actions">
+                    <div class="slds-page-header__controls">
+
+                        <div class="slds-page-header__control">
+                            <ul class="slds-button-group-list">
+                                <li>
+                                    <button class="slds-button slds-button_neutral" onclick={openFacebook}>Facebook</button>
+                                </li>
+                                <li>
+                                    <button class="slds-button slds-button_neutral" onclick={openTwitter}>Twitter</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container">
+            <div style="flex-basis:30%;height:100%;border: 2px solid #f3f2f2;border-radius: 10px;">
+                <lightning-card>
+                    <div slot="title" class="card-header">
+                        <lightning-icon icon-name="standard:user" size="small"></lightning-icon>
+                        <p style="margin-left:10px;font-weight:bold;">Student Details</p>
+                    </div>
+
+                    <div class="card-body">
+                        <div class="slds-grid" style="margin-bottom:7px;">
+                            <div class="slds-col slds-order_1 slds-large-order_1">
+                                <div> <img src="https://i.ibb.co/bdPH4My/Handsome-young-indian-student-man-read-notebooks-while-standing-on-the-street.jpg"
+                                        style="height:200px;width:200px"></img>
+                                </div>
+                            </div>
+                            <div class="slds-col slds-order_2 slds-large-order_2 card-fields">
+
+                                <div class="slds-form-element">
+                                    <label for="form-element-04" class="card-label">Student Name</label>
+                                    <div class="slds-form-element__control">
+                                        <input type="text" id="form-element-04" value="Karan Patil" class="slds-input" />
+                                    </div>
+                                </div>
+
+                                <div class="slds-form-element">
+                                    <label for="form-element-01" class="card-label">Phone Number</label>
+                                    <div class="slds-form-element__control">
+                                        <input type="text" id="form-element-01" value="6665789090" class="slds-input" />
+                                    </div>
+                                </div>
+                                <div class="slds-form-element">
+                                    <label for="form-element-02" class="card-label">Parent/ Guardian's Name</label>
+                                    <div class="slds-form-element__control">
+                                        <input type="text" id="form-element-02" value="Krishna Patil" class="slds-input" />
+                                    </div>
+                                </div>
+                                <div class="slds-form-element">
+                                    <label for="form-element-03" class="card-label">Parent/ Guardian's Phone</label>
+                                    <div class="slds-form-element__control">
+                                        <input type="text" id="form-element-03" value="Simran Patil" class="slds-input" />
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <div>
+                        </div>
+                        
+
+                        <div class="slds-form-element">
+                            <label for="form-element-05" class="card-label">Email Address</label>
+                            <div class="slds-form-element__control">
+                                <input type="text" id="form-element-05" value="karan.patil@gmail.com" class="slds-input" />
+                            </div>
+                        </div>
+
+                        <div class="slds-clearfix" style="align-self:flex-end;margin-top:42px;">
+                            <div class="slds-float_right">
+                                <button class="slds-button btn" style="width:150px">Update Profile</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </lightning-card>
+            </div>
+            <div style="flex-basis:30%;height:100%;border: 2px solid #f3f2f2;border-radius: 10px;">
+                <lightning-card>
+                    <div slot="title" class="card-header">
+
+                        <lightning-icon icon-name="standard:record" size="small"></lightning-icon>
+                        <p style="margin-left:10px;font-weight:bold;">Course and Center Details</p>
+                    </div>
+                    <div class="slds-grid slds-gutters card-flex"
+                        style="background:white;line-height:2.1;margin:5px;height:350px;">
+                        <div class="slds-col">
+                            <lightning-input type="text" label="Program" value="Distance Learning Program"></lightning-input>
+                            <lightning-input type="text" label="Stream" value="JEE(Main)"></lightning-input>
+                            <lightning-input type="text" label="Course" value="Nurture Course Phase VI">
+                            </lightning-input>
+                            <lightning-input type="text" label="Medium" value="English"></lightning-input>
+                            <lightning-input type="text" label="Admission Mode" value="Direct Mode">
+                            </lightning-input>
+                        </div>
+                        <div class="slds-col">
+                            <lightning-input type="text" label="Classroom Center" value="Chandigarh"></lightning-input>
+                            <lightning-input type="text" label="Class" value="XI"></lightning-input>
+                            <lightning-input type="text" label="School" value="DPS"></lightning-input>
+                            <lightning-input type="text" label="Board" value="CBSE"></lightning-input>
+                            <div class="slds-clearfix" style="margin-top:66px;">
+                                <div class="slds-float_right">
+                                    <button class="slds-button btn"> Change Center</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+            <div style="flex-basis:30%;height:100%;border: 2px solid #f3f2f2;border-radius: 10px;">
+                <lightning-card>
+                    <div slot="title" class="card-header">
+                        <lightning-icon icon-name="standard:performance" size="small"></lightning-icon>
+                        <p style="margin-left:10px;font-weight:bold;">Performance and Results</p>
+                    </div>
+                    <div class="slds-grid slds-gutters card-flex"
+                        style="background:white;line-height:2.1;margin:5px;display:flex;align-items:center;flex-direction:column;height:350px;">
+                        <div style="flex-basis:100%">
+                            <img src="https://institutesb.my.salesforce.com/resource/1598353349000/markschartbar" style="height:320px"></img>
+                        </div>
+                        <div class="slds-clearfix" style="margin-right:10px;align-self:flex-end;">
+                            <div class="slds-float_right">
+                                <button class="slds-button btn"> Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+
+
+        </div>
+        <div class="container" style="margin-top: 10px; margin-bottom:10px;">
+
+            <div style="flex-basis:30%;height:100%;border: 2px solid #f3f2f2;border-radius: 10px;">
+                <lightning-card>
+                    <div slot="title" class="card-header">
+                        <lightning-icon icon-name="standard:operating_hours" size="small"></lightning-icon>
+                        <p style="margin-left:10px;font-weight:bold;">Attendance</p>
+                    </div>
+                    <div class="slds-grid slds-gutters card-flex"
+                        style="background:white;line-height:2.1;margin:5px;display:flex;align-items:center;flex-direction:column;height:350px;">
+                        <div style="flex-basis:100%">
+                            <img src="https://institutesb.my.salesforce.com/resource/1598345795000/attendance" style="height:320px"></img>
+                        </div>
+                        <div class="slds-clearfix" style="margin-right:10px;align-self:flex-end;">
+                            <div class="slds-float_right">
+                                <button class="slds-button btn" style="width:150px"> Mark Attendance</button>
+                            </div>
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <div style="flex-basis:30%;height:100%;border: 2px solid #f3f2f2;border-radius: 10px;">
+                <lightning-card>
+                    <div slot="title" class="card-header">
+                        <lightning-icon icon-name="standard:partner_fund_allocation" size="small"></lightning-icon>
+                        <p style="margin-left:10px;font-weight:bold;">Fee and EMI</p>
+                    </div>
+                    <div class="slds-grid slds-gutters card-flex"
+                        style="background:white;line-height:2.1;margin:5px;display:flex;align-items:center;flex-direction:column;height:350px;">
+                        <div style="flex-basis:100%">
+                            <img src="https://institutesb.my.salesforce.com/resource/1598344186000/Feeandemi" style="height:320px"></img>
+                        </div>
+                        <div class="slds-clearfix" style="margin-right:10px;align-self:flex-end;">
+                            <div class="slds-float_right">
+                                <button class="slds-button btn" style="width:150px"> Change EMI Cycle</button>
+                            </div>
+                        </div>
+                    </div>
+                </lightning-card>
+            </div>
+
+            <div style="flex-basis:30%;height:100%;border: 2px solid #f3f2f2;border-radius: 10px;">
+                <c-cases-data></c-cases-data>
+            </div>
+           
+        </div>
+    </div>

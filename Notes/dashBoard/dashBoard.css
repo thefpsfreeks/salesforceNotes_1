@@ -1,0 +1,39 @@
+.order-stats {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.order-card {
+    flex: 1;
+    min-width: 180px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    text-align: center;
+    padding: 20px;
+    transition: all 0.2s ease-in-out;
+}
+
+.order-card:hover {
+    border-color: #F05A22;
+    box-shadow: 0 4px 12px rgba(240,90,34,0.2);
+    transform: translateY(-3px);
+}
+
+.order-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.order-value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #F05A22;
+}

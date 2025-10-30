@@ -1,0 +1,50 @@
+<!-- Colorful Email to Account Owner: New Contact Created -->
+<table align="center" cellpadding="0" cellspacing="0" width="100%" style="background: linear-gradient(135deg, #fceabb 0%, #f8b500 100%);">
+  <tr>
+    <td align="center">
+      <table cellpadding="0" cellspacing="0" width="600" style="background: #ffffff; border-radius:14px; box-shadow:0 4px 24px rgba(255, 182, 193, 0.5); margin:32px 0; font-family: Arial, sans-serif;">
+        <tr>
+          <td align="center" style="padding:30px 0 16px 0; background: #ff6f61; border-radius:14px 14px 0 0;">
+            <img src="https://cdn.pixabay.com/photo/2014/04/03/10/29/contact-312617_960_720.png" width="85" style="border-radius:50%; box-shadow:0 4px 14px #ff6f61; background:#fff; padding:8px;" alt="Contact Added">
+          </td>
+        </tr>
+        <tr>
+          <td align="left" style="padding:16px 36px 0 36px;">
+            <h2 style="color:#d72631; font-size:28px; margin:0 0 8px 0; font-weight:700; letter-spacing:1.2px;">
+              New Contact Added to Your Account
+            </h2>
+            <p style="color:#222831; font-size:18px; margin:0;">
+              Hello <span style="color:#ff5722; font-weight:bold;"></span>,
+            </p>
+            <p style="color:#393e46; font-size:16px; margin-top:14px; line-height:1.6;">
+              A new contact has been created for your account:<br>
+              <b style="color:#00adb5; font-size:18px;">{{{Recipient.FirstName}}} {{{Recipient.LastName}}}</b><br>
+              Email: <a href="mailto:{Contact.Email}" style="color:#f38181; text-decoration:none; font-weight:bold;">{Contact.Email}</a><br>
+              Phone: <span style="color:#6a0572; font-weight:bold;">{{{Recipient.Email}}}</span>
+            </p>
+            <p style="color:#3e3e3e; font-size:16px; margin-top:8px; line-height:1.6;">
+              The contact was added to the account: <b style="color:#f67280;">{{{Account.Name}}}</b><br>
+              Created on: <b style="color:#f9a826;">{{{Recipient.CreatedDate}}}</b>
+            </p>
+            <p style="color:#606060; font-size:14px; margin-top:12px;">
+              Please log in to Salesforce for further details and to take action, if required.
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="padding:28px 36px 24px 36px;">
+            <a href="#" style="background: linear-gradient(90deg, #f938ab 0%, #ff5722 100%); color: #fff; text-decoration:none; border-radius:30px; padding:16px 48px; font-size:20px; font-weight:bold; display:inline-block; box-shadow:0 6px 12px rgba(255, 71, 92, 0.8);">
+              View Account
+            </a>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 36px 24px 36px; font-size:14px; color:#ad1457; font-weight:bold; text-align:center;">
+            Thank you,<br>
+            <span style="color:#880e4f; font-weight:900;">Your CRM Team</span>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>

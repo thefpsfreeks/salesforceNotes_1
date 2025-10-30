@@ -1,0 +1,39 @@
+.card-header{
+    display:flex;
+    align-items:center;
+}
+
+.card-body{
+    display:flex;
+    flex-direction:column;
+    height:350px;
+    padding:15px;
+}
+
+.card-flex{
+    display:flex;
+}
+
+.card-fields{
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+}
+
+.container{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+}
+
+.btn{
+    background:#44995a;
+    color:white;
+    width:120px;
+    display: flex;
+    justify-content:center;
+}
+
+.card-label{
+    font-weight:bold;
+}
